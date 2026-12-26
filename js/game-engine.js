@@ -67,11 +67,11 @@ export function canStartChapter(state = {}, chapterId) {
   return chapterRequirementsMet(state, chapter);
 }
 
-export function continueToChapter(state, chapterId) {
+export function continueToChapter(state, chapterId, persist = saveState) {
   const firstScene = getChapterStart(chapterId);
   if (!firstScene) return { ok: false, reason: "chapter-unavailable" };
   if (!canStartChapter(state, chapterId)) return { ok: false, reason: "chapter-locked" };
-  const entered = enterScene(state, firstScene);
+  const entered = enterScene(state, firstScene, persist);
   return entered ? { ok: true, state: entered } : { ok: false, reason: "chapter-start-locked" };
 }
 
@@ -152,18 +152,20 @@ export function resolveChapterTwoOutcome(state) {
   };
 }
 
-export function startNewGame(chapterId = "chapter-1") {
+export function startNewGame(chapterId = "chapter-1", persist = saveState) {
   const firstScene = getChapterStart(chapterId);
   const chapter = getChapter(chapterId);
   if (!firstScene || chapter?.requiresCompletedChapters?.length) return null;
-  return saveState(createInitialState(firstScene, chapterId));
+  return persist(createInitialState(firstScene, chapterId));
 }
 
-export function enterScene(state, sceneId) {
+export function enterScene(state, sceneId, persist = saveState) {
   if (!canEnterScene(state, sceneId)) return null;
-  const visitedScenes = state.visitedScenes.includes(sceneId)
-    ? state.visitedScenes
-    : [...state.visitedScenes, sceneId];
+  // The initial position has no earlier visits. Record the opening on
+  // departure, without backfilling older saves already beyond this scene.
+  const visits = state.sceneId === "c1-opening" && !state.visitedScenes.length
+    ? [state.sceneId] : state.visitedScenes;
+  const visitedScenes = visits.includes(sceneId) ? visits : [...visits, sceneId];
   const scene = sceneFor(sceneId);
   const chapterId = scene.chapterId;
   const completedChapters = { ...state.completedChapters };
@@ -180,10 +182,10 @@ export function enterScene(state, sceneId) {
   };
   if (scene.effects) nextState = applyEffects(nextState, scene.effects);
   if (sceneId === "c2-the-morning-after") nextState = resolveChapterTwoOutcome(nextState);
-  return saveState(nextState);
+  return persist(nextState);
 }
 
-export function choose(state, sceneId, choiceId) {
+export function choose(state, sceneId, choiceId, persist = saveState) {
   const scene = sceneFor(sceneId);
   const choice = scene?.choices?.find((candidate) => candidate.id === choiceId);
   if (!choice || !meetsRequirements(state, choice.requires)) return { ok: false, reason: "choice-not-available" };
@@ -207,7 +209,7 @@ export function choose(state, sceneId, choiceId) {
   }
 
   if (choice.nextScene) {
-    const entered = enterScene(next, choice.nextScene);
+    const entered = enterScene(next, choice.nextScene, persist);
     if (!entered) return { ok: false, reason: "next-scene-locked" };
     next = entered;
   }
@@ -215,13 +217,13 @@ export function choose(state, sceneId, choiceId) {
   return { ok: true, state: next, choice };
 }
 
-export function continueFromScene(state, sceneId) {
+export function continueFromScene(state, sceneId, persist = saveState) {
   const scene = sceneFor(sceneId);
   if (!scene?.nextScene) {
     const chapterId = scene?.chapterId ?? state.activeChapterId;
     return {
       ok: true,
-      state: saveState({
+      state: persist({
         ...state,
         activeChapterId: chapterId,
         completedChapters: { ...state.completedChapters, [chapterId]: true },
@@ -229,9 +231,18 @@ export function continueFromScene(state, sceneId) {
       })
     };
   }
-  const entered = enterScene(state, scene.nextScene);
+  const entered = enterScene(state, scene.nextScene, persist);
   return entered ? { ok: true, state: entered } : { ok: false, reason: "next-scene-locked" };
 }
+
+// The UI and the save validator calculate the same transitions without I/O.
+const inMemory = state => state;
+export const storyMoves = Object.freeze({
+  startNewGame: () => startNewGame("chapter-1", inMemory),
+  choose: (state, scene, choice) => choose(state, scene, choice, inMemory),
+  continueFromScene: (state, scene) => continueFromScene(state, scene, inMemory),
+  continueToChapter: (state, chapter) => continueToChapter(state, chapter, inMemory)
+});
 
 export function portraitStageForValue(portraitValue = 0) {
   if (portraitValue >= 2) return 2;

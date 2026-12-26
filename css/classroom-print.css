@@ -1,0 +1,9 @@
+@page { size: A4 portrait; margin: 16mm; }
+html, body { background: white; font: 11pt/1.4 Georgia, serif; }
+.skip, .no-print, .study-head, nav, .ornament,
+#app:not([data-view-name="print"]), main > :not(.print-sheet) { display:none !important; }
+.grid, .shell, .print-sheet { display: block; padding: 0; margin: 0; max-width: none; }
+.print-sheet, .print-sheet * { background: white !important; color: #191412 !important; box-shadow:none !important; }
+.print-sheet :is(section, li, img, blockquote) { break-inside: avoid; }
+.print-sheet :is(h1, h2, h3) { break-after: avoid; }
+.print-sheet img.lit { max-width: 65mm; }

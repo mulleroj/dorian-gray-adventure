@@ -13,13 +13,18 @@ function choiceWasMade(state, choice) {
 }
 
 function storyFactMatches(state, requirement) {
-  if (!isPlainObject(requirement) || typeof requirement.key !== "string") return false;
-  if (!Object.prototype.hasOwnProperty.call(STORY_FACT_KEYS, requirement.key)) return false;
-  return state.storyFacts?.[requirement.key] === requirement.value;
+  if (!isPlainObject(requirement) || typeof requirement.key !== "string") return null;
+  if (!Object.hasOwn(STORY_FACT_KEYS, requirement.key)) return null;
+  const values = STORY_FACT_KEYS[requirement.key];
+  const actual = state.storyFacts?.[requirement.key];
+  if (!values.includes(actual) || (requirement.value !== null && !values.includes(requirement.value))) return null;
+  return actual === requirement.value;
 }
 
-export function matchesNarrativeCondition(state = {}, condition = {}) {
-  if (!isPlainObject(condition)) return false;
+// Unknown is distinct from false. In particular, "not dead" cannot
+// establish that a character is alive before the outcome is known.
+function evaluate(state, condition) {
+  if (!isPlainObject(condition)) return null;
 
   const checks = [];
   if (typeof condition.flag === "string") {
@@ -27,47 +32,44 @@ export function matchesNarrativeCondition(state = {}, condition = {}) {
   }
   if (condition.choice) checks.push(choiceWasMade(state, condition.choice));
   if (condition.storyFact) checks.push(storyFactMatches(state, condition.storyFact));
-  if (condition.minReputation !== undefined) checks.push(state.reputation >= condition.minReputation);
-  if (condition.minConscience !== undefined) checks.push(state.conscience >= condition.minConscience);
-  if (condition.minPortrait !== undefined) checks.push(state.portrait >= condition.minPortrait);
+  for (const [test, score] of [["minReputation", "reputation"], ["minConscience", "conscience"], ["minPortrait", "portrait"]]) {
+    if (condition[test] !== undefined) checks.push(Number.isFinite(state[score]) ? state[score] >= condition[test] : null);
+  }
   if (typeof condition.behaviourProfile === "string") {
     checks.push(chapterFourBehaviourProfile(state) === condition.behaviourProfile);
   }
-  if (Array.isArray(condition.all)) checks.push(condition.all.every((item) => matchesNarrativeCondition(state, item)));
-  if (Array.isArray(condition.any)) checks.push(condition.any.some((item) => matchesNarrativeCondition(state, item)));
-  if (condition.not) checks.push(!matchesNarrativeCondition(state, condition.not));
-
-  return checks.length > 0 && checks.every(Boolean);
+  if (Array.isArray(condition.all)) checks.push(...condition.all.map(item => evaluate(state, item)));
+  if (Array.isArray(condition.any)) {
+    const results = condition.any.map(item => evaluate(state, item));
+    checks.push(results.includes(true) ? true : results.includes(null) ? null : false);
+  }
+  if (condition.not) {
+    const result = evaluate(state, condition.not);
+    checks.push(result === null ? null : !result);
+  }
+  if (!checks.length || checks.includes(null)) return null;
+  return checks.every(Boolean);
 }
 
-function normaliseSegment(segment) {
-  if (typeof segment === "string") return { text: segment, sensitive: false };
+export function matchesNarrativeCondition(state = {}, condition = {}) {
+  return evaluate(state, condition) === true;
+}
+
+function renderSegment(segment, state, skipSensitive) {
+  if (typeof segment === "string") return segment;
   if (!isPlainObject(segment) || typeof segment.text !== "string") return null;
-  return {
-    text: segment.text,
-    sensitive: segment.sensitive === true,
-    when: segment.when
-  };
+  if (segment.when && !matchesNarrativeCondition(state, segment.when)) return null;
+  if (skipSensitive && segment.sensitive) return segment.shortText ?? null;
+  const reading = segment.readings?.find(item => matchesNarrativeCondition(state, item.when));
+  return reading?.text ?? segment.text;
 }
 
 export function resolveSceneParagraphs(scene, state = {}, options = {}) {
   if (!scene) return [];
-  const skipSensitive = options.skipSensitive === true;
-  const base = (scene.paragraphs ?? [])
-    .map(normaliseSegment)
-    .filter(Boolean)
-    .filter((segment) => !segment.when || matchesNarrativeCondition(state, segment.when))
-    .filter((segment) => !(skipSensitive && segment.sensitive))
-    .map((segment) => segment.text);
-
-  const conditional = (scene.conditionalText ?? [])
-    .map(normaliseSegment)
-    .filter(Boolean)
-    .filter((segment) => matchesNarrativeCondition(state, segment.when))
-    .filter((segment) => !(skipSensitive && segment.sensitive))
-    .map((segment) => segment.text);
-
-  return [...base, ...conditional];
+  const conditional = (scene.conditionalText ?? []).filter(segment => segment.when);
+  return [...(scene.paragraphs ?? []), ...conditional]
+    .map(segment => renderSegment(segment, state, options.skipSensitive === true))
+    .filter(text => typeof text === "string");
 }
 
 export function resolveStoryNote(scene, state = {}) {

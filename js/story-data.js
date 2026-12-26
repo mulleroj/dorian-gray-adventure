@@ -19,7 +19,7 @@ export const STORY_DATA = {
         },
         sibylOffstage: {
           src: "assets/portraits/character-sibyl-vane-offstage.webp",
-          alt: "Sibyl Vane in modest everyday Victorian dress in a quiet theatre threshold."
+          alt: "Sibyl Vane in simple Victorian clothes at a quiet theatre doorway."
         }
       },
       locations: {
@@ -70,7 +70,7 @@ export const STORY_DATA = {
           "Is Lord Henry offering advice, or trying to control Dorian?"
         ],
         comprehension: [
-          "Where does Dorian meet Basil and Lord Henry?",
+          "Where does Dorian meet Lord Henry?",
           "What does Basil paint for Dorian?",
           "What does Lord Henry say about youth?",
           "How does the portrait make Dorian think differently about time?",
@@ -118,7 +118,7 @@ export const STORY_DATA = {
           "Why does the canonical outcome remain separate from the two alternative outcomes?"
         ],
         comprehension: [
-          "Where does Dorian first meet Sibyl?",
+          "Where does Dorian first see Sibyl perform?",
           "What does the theatre audience admire about Sibyl?",
           "What does Sibyl ask Dorian to notice about her life off stage?",
           "How does the final performance change Dorian's feelings?",
@@ -242,7 +242,7 @@ export const STORY_DATA = {
           "Why does Dorian keep returning to the locked room?",
           "What do people observe, and what do they only guess?",
           "Why does his young face make some people doubt rumours?",
-          "Why does the portrait's deeper change result from a pattern rather than one choice?",
+          "What suggests that the portrait changes over time rather than because of a single choice?",
           "How does the yellow book change from an idea into a habit?",
           "How does Dorian's public life protect him and isolate him at the same time?",
           "What does Basil know, and what does he still not know?",
@@ -257,13 +257,13 @@ export const STORY_DATA = {
           { title: "The Locked Room, Again", focus: "Make the repeated return to the changed portrait a private ritual before the next turning point." },
           { title: "The Face in the Mirror", focus: "Let years, choices, concealment, and repeated returns leave the shared later mark on the portrait." },
           { title: "An Invitation Withheld", focus: "Show accumulated social distance and interpret it through the pattern of earlier choices." },
-          { title: "The Door Before the Next Chapter", focus: "End with Basil's announced concern and pressure before, but not during, the Chapter V confrontation." }
+          { title: "The Door Before the Next Chapter", focus: "End with Basil's message, before he sees how his painting has changed." }
         ],
         decisions: [
           "Decision I: share the evening, shape the evening, or use charm as a shield.",
           "Decision II: ask what was seen, calmly deflect, or joke about the rumour.",
           "Decision III: share the music, control the memory, or use beauty as a shield.",
-          "Decision IV: name the change, control the comparison, or cover the portrait and return."
+          "Decision IV: Look for a visible change, control the comparison, or cover the portrait and return."
         ],
         canonAndAlternatives: "Wilde's Chapter XI supplies the long-term yellow-book influence, unchanged appearance, aesthetic life, rumours, and social pressure. The compressed time span, four decisions, living Sibyl continuities, choice-pattern variations, and shared later portrait change are interactive additions; Chapter XII remains future Chapter V material."
       }
@@ -280,7 +280,7 @@ export const STORY_DATA = {
       requiresStoryFacts: ["portraitLocation", "portraitStageUnlock", "basilSuspicion", "sibylOutcome", "yellowBookResponse"],
       requiresStoryFactValues: { portraitLocation: "locked-schoolroom", portraitStageUnlock: "stage-4" },
       teacherNotes: {
-        literaryBasis: "This chapter adapts Oscar Wilde's 1891 Chapters XII and XIII: Basil confronts Dorian, sees the portrait, urges him to change, and dies in the canonical plot. Chapter XIV remains outside this chapter.",
+        literaryBasis: "In Chapter XIII of Wilde’s novel, Dorian kills Basil Hallward. The two paths in which Basil lives belong to this adaptation. This chapter adapts Oscar Wilde's 1891 Chapters XII and XIII: Basil confronts Dorian, sees the portrait, urges him to change, and dies in the canonical plot. Chapter XIV remains outside this chapter.",
         adaptation: "The ten-scene common story sequence, four decisions, two ways for Basil to survive, three possible endings, and the shared portrait change are interactive adaptations. The living Basil alternatives are not Wilde's canonical plot.",
         continuity: "Sibyl's outcome, the yellow book, Basil's suspicion, and the pattern of choices in Chapter IV alter short prose only. They never create alternate scene chains or change the Basil outcome rules.",
         goals: [
@@ -299,7 +299,7 @@ export const STORY_DATA = {
           "What does Basil understand after seeing it?",
           "What does Basil ask Dorian to do?",
           "How does Dorian respond to responsibility?",
-          "Which endings are canonical and which are interactive?"
+          "Which outcomes follow Wilde’s novel, and which belong to this adaptation?"
         ],
         discussion: [
           "Is seeing evidence the same as understanding a person?",
@@ -319,14 +319,14 @@ export const STORY_DATA = {
           { title: "Basil Sees", focus: "Let Basil witness the accumulated damage already held by the portrait." },
           { title: "Basil Asks for Change", focus: "Hear Basil's appeal before Dorian answers it." },
           { title: "After the Truth", focus: "Choose whether to listen, shift blame, or reject Basil's judgement." },
-          { title: "The Final Response", focus: "Accept limited help, end the conversation, or threaten the witness without sensational wording." },
-          { title: "After the Door", focus: "Face what follows and close Chapter V without beginning Chapter VI." }
+          { title: "The Final Response", focus: "Express willingness to accept Basil's help, end the conversation, or threaten Basil to keep him silent." },
+          { title: "After the Door", focus: "Even if Dorian is willing to accept help, Basil may offer limited support or leave and keep his distance." }
         ],
         decisions: [
           "Decision I: ask what Basil actually saw, defend the public name, or attack the gossip.",
           "Decision II: warn before the door, challenge Basil to look, or admit partial truth.",
           "Decision III: listen and answer, blame the portrait and Basil, or reject his judgement.",
-          "Decision IV: accept limited help, end the conversation, or silence the witness."
+          "Decision IV: Express willingness to accept Basil's help, end the conversation, or threaten Basil to keep him silent."
         ],
         canonAndAlternatives: "Canonical: Basil confronts Dorian, sees the portrait, urges change, and dies in Wilde's plot. Interactive alternatives: Basil survives and keeps his distance, Basil survives and offers limited help, and the player's four decisions. These alternatives are not presented as Wilde's canon.",
         contentWarning: "For the canonical Basil-death outcome only, the transition is restrained and non-graphic; continue, skip the marked transition, or pause without changing your progress."
@@ -353,7 +353,7 @@ export const STORY_DATA = {
       teacherNotes: {
         literaryBasis: "This chapter adapts the final movement of Oscar Wilde's 1891 Chapters XIX and XX: Dorian claims that he has changed, Henry questions one good act, and the portrait becomes the last evidence against an easy explanation.",
         adaptation: "The nine-scene shared spine, four decisions, continuity variations, shared portrait change, and three endings are original B1 interactive adaptations. Events from Chapters XIV–XVIII are summarised as consequences; those intervening events are not played in this chapter.",
-        continuity: "Sibyl's outcome, Basil's outcome, the yellow-book response, and the pattern of choices in Chapter IV alter short prose only. They never create alternate chains, hidden morality scores, or different final-choice menus.",
+        continuity: "The fates of Sibyl and Basil and your choices in Chapter IV affect short passages in this chapter. Your response to the yellow book does not select a separate passage here. None of these earlier choices creates a new sequence of scenes, a hidden morality score or a different set of final choices.",
         goals: [
           "Distinguish an intention to change from proof of transformation.",
           "Discuss how motive can complicate an apparently good action.",
@@ -363,14 +363,14 @@ export const STORY_DATA = {
         ],
         vocabulary: ["change", "evidence", "motive", "dignity", "freedom", "responsibility", "consequence", "history", "interpretation", "secret", "irreversible", "survive", "body", "age"],
         comprehension: [
-          "Why does Dorian believe that one act can prove he has changed?",
+          "What does Dorian hope his good deed will prove?",
           "Why does Henry remain sceptical about the act?",
           "What is the difference between a kind result and a selfless motive?",
           "Why does Dorian return to the portrait?",
           "What does the final damaged portrait show about the limits of his explanation?",
           "How do the three interpretation choices change the way Dorian reads the image?",
-          "Why is the final decision irreversible even when Dorian does not attack the portrait?",
-          "Which ending follows Wilde's final movement and which endings are interactive alternatives?"
+          "What might Dorian be unable to undo, even if he leaves the portrait untouched?",
+          "How does your ending differ from the ending of Wilde’s novel?"
         ],
         discussion: [
           "Can one good action prove that a person has changed?",
@@ -386,23 +386,34 @@ export const STORY_DATA = {
           { title: "The Claim", focus: "Adapt Chapter XIX as Dorian presents one apparently good act to a sceptical Henry." },
           { title: "One Example", focus: "Describe a small considerate act without making the woman owe Dorian gratitude or forgiveness." },
           { title: "What Was the Act For?", focus: "Test the motive behind the claimed change without awarding a moral status." },
-          { title: "The Portrait Does Not Agree", focus: "Let the final damaged image appear before any irreversible choice." },
+          { title: "The Portrait Does Not Agree", focus: "Let the reader see the damaged portrait before Dorian makes his final choice." },
           { title: "What Does It Show?", focus: "Interpret the image through three perspectives that do not alter the final action." },
-          { title: "The Final Choice", focus: "Make the direct choice between facing the truth, keeping the secret, or destroying the portrait." },
+          { title: "The Final Choice", focus: "Choose whether to face the truth, keep the secret, or try to destroy the portrait." },
           { title: "The Last Image", focus: "Close the arc with three clearly described consequences and a factual, non-graphic movement." }
         ],
         decisions: [
           "Decision I: state the act plainly, use it as proof, or admit uncertainty.",
           "Decision II: protect her dignity, protect your image, or refuse the motive question.",
           "Decision III: face what the portrait shows, call it a curse, or deny that it can judge.",
-          "Decision IV: stop hiding the truth, cover the portrait again, or destroy the portrait."
+          "Decision IV: stop hiding the truth, cover the portrait again, or attempt to destroy the portrait."
         ],
-        canonAndAlternatives: "Wilde's Chapters XIX and XX supply Dorian's claim of change, Henry's doubt, the worsening portrait, the attempt to destroy it, the death consequence, and the restored young image. The ending in which Dorian destroys the portrait follows that final movement in restrained B1 adaptation; the endings in which Dorian faces the truth or keeps the secret are interactive alternatives and are not presented as Wilde's original plot.",
-        contentWarning: "For the portrait-destroyed ending only, the death consequence is stated factually and without graphic detail; continue, skip the marked transition, or pause without changing your progress."
+        canonAndAlternatives: "Wilde's Chapters XIX and XX supply Dorian's claim of change, Henry's doubt, the worsening portrait, the attempt to destroy it, the death consequence, and the restored young image. In the ending based on Wilde's novel, Dorian attempts to destroy the portrait. The painting returns to its original appearance. The endings in which Dorian faces the truth or keeps the secret are interactive alternatives.",
+        contentWarning: "Only the ending in which Dorian attempts to destroy the portrait mentions his death. Readers can continue, read a shorter version or pause. The shorter version still states that he dies."
       }
     }
   ],
   glossary: {
+    "between scenes": "after one part of a play ends and before the next begins",
+    "hold still": "to keep something from moving",
+    "worth having": "good or important enough to want",
+    "thin and uncertain": "only a few people clap, and they seem unsure",
+    "explain away": "to make a problem seem less serious by giving reasons",
+    "schoolroom": "a room in a house where children had lessons",
+    "postpone": "to leave something until later",
+    "fatigue": "a strong feeling of tiredness",
+    "the eve of": "the day or evening just before an important day",
+    "face (verb)": "to accept that something difficult is real and deal with it",
+    "undo": "to make the effects of something disappear",
     portrait: "a painting of a person, especially of their face",
     studio: "a room where an artist works",
     canvas: "a strong cloth used by artists for painting",
@@ -440,7 +451,7 @@ export const STORY_DATA = {
     explanation: "a reason or description that makes something clear",
     secret: "something kept hidden from other people",
     hide: "to put something where it cannot easily be seen",
-    reveal: "to show something that was hidden",
+    reveal: "the moment when something hidden is shown",
     cover: "something placed over an object to hide or protect it",
     lock: "a device that keeps a door closed until it is opened with a key",
     key: "a small object used to open a lock",
@@ -449,6 +460,7 @@ export const STORY_DATA = {
     trust: "the belief that someone is honest and will not harm you",
     suspicion: "a feeling that something may be wrong or hidden",
     doubt: "a feeling of not being sure",
+    "doubt (verb)": "to feel that something may not be true",
     responsibility: "the duty to deal with the results of your actions",
     excuse: "a reason given to explain or defend an action",
     ashamed: "feeling bad because you believe you have done something wrong",
@@ -496,6 +508,7 @@ export const STORY_DATA = {
     help: "to give support to someone",
     survive: "to continue to live after danger or difficulty",
     separate: "to move apart or stop being together",
+    "separate evidence from gossip": "to recognise the difference between facts and things people say without proof",
     recognise: "to know someone or something because it is familiar",
     fog: "a thick cloud close to the ground that makes it hard to see",
     birthday: "the day each year when a person was born",
@@ -519,8 +532,8 @@ export const STORY_DATA = {
     support: "help or encouragement given to someone",
     loss: "the fact of no longer having someone or something",
     hidden: "kept where other people cannot see it",
-    change: "the act or result of becoming different",
-    answer: "something said or written in reply to a question",
+    change: "change (verb) — to become different • a change (noun) — a difference in how someone or something is",
+    answer: "an answer — what you say when someone asks you a question • to answer — to respond to a question",
     listen: "to pay attention to what someone says",
     act: "something that a person does",
     age: "the length of time a person has lived",
@@ -543,11 +556,11 @@ export const STORY_DATA = {
     choice: "an act of selecting between possibilities",
     face: "the front part of a person's head",
     house: "a building where people live",
-    quiet: "making very little sound",
+    quiet: "a quiet house — a house with little noise • the quiet — the silence around you",
     peace: "a calm state without conflict",
-    life: "the condition of being alive",
+    life: "the time you are alive, or the way you live",
     example: "something used to show what another thing is like",
-    country: "an area of land with its own people and government",
+    country: "in the country = away from towns and cities",
     proof: "facts or information that show something is true",
     character: "the qualities that make a person different from others",
     uncertainty: "the state of not knowing what is true or what will happen",
@@ -581,11 +594,12 @@ export const STORY_DATA = {
         "'You have given me something rare,' he says. 'Not only a face. A moment.'",
         "Before you can answer, the door opens. A tall man with a light smile enters without waiting to be invited."
       ],
-      terms: ["devotion", "rare"],
+      terms: ["devotion", "rare", "afraid"],
       nextScene: "c1-henry-arrives",
       sourceNote: "The friendship between Basil and Dorian is based on the original novel; the dialogue is an original B1 adaptation."
     },
     "c1-henry-arrives": {
+      terms: ["expression"],
       chapterId: "chapter-1",
       kind: "choice",
       eyebrow: "A new voice",
@@ -628,7 +642,7 @@ export const STORY_DATA = {
         "'Youth is the one thing worth having,' he says. 'It is fleeting. One day you will look in a mirror and see what time has taken.'",
         "The idea follows you like a shadow."
       ],
-      terms: ["fleeting", "vanity", "influence"],
+      terms: ["fleeting", "vanity", "influence", "worth having"],
       prompt: "What do you do with Henry's idea?",
       decisionLabel: "Accept the idea or question it?",
       choices: [
@@ -649,9 +663,10 @@ export const STORY_DATA = {
           reflection: "You questioned the charm of a simple answer."
         }
       ],
-      sourceNote: "The conversation develops Henry's philosophy from the novel without reproducing its original wording."
+      sourceNote: "The opening phrase about youth comes from Chapter II. The rest of the speech is adapted."
     },
     "c1-portrait-unveiled": {
+      terms: ["afraid", "expression"],
       chapterId: "chapter-1",
       kind: "choice",
       eyebrow: "The covered canvas",
@@ -662,7 +677,7 @@ export const STORY_DATA = {
         "The portrait is you — your face, your eyes, the exact expression you wore when you entered. Yet the painted face seems more alive than your own.",
         "For a moment, the room is silent. You understand why Basil was afraid to show it."
       ],
-      prompt: "How closely do you face the image?",
+      prompt: "How closely will you look at the portrait?",
       decisionLabel: "Look at the portrait or look away?",
       choices: [
         {
@@ -696,7 +711,7 @@ export const STORY_DATA = {
         "Basil reaches for the cloth. 'Do not look at it like that,' he says. 'A portrait is only paint.'",
         "But Lord Henry's voice returns to you: youth is fleeting. The thought feels less like a lesson now and more like a promise."
       ],
-      terms: ["unease", "warning"],
+      terms: ["unease", "warning", "expression"],
       nextScene: "c1-closing",
       sourceNote: "The hidden detail extends the novel's original events with a new moment."
     },
@@ -708,7 +723,7 @@ export const STORY_DATA = {
       location: "Basil's studio",
       paragraphs: [
         "Outside, London is turning dark. Basil covers the portrait again, but the image stays in your mind.",
-        "You leave the studio with a new question: if a face can remain young in paint, where will time go instead?",
+        "As you leave the studio, you make a wish. If only you could stay young and the portrait could grow old instead.",
         "The night does not answer. It only waits."
       ],
       nextScene: null,
@@ -721,7 +736,7 @@ export const STORY_DATA = {
       title: "The Theatre in the Evening",
       location: "A small theatre in London",
       paragraphs: [
-        "Several evenings have passed since Basil's studio. The covered portrait still waits behind its curtain, but London has given you another place to look: a small theatre glowing at the end of a dark street.",
+        "Several evenings have passed since Basil's studio. Basil has sent the portrait to your house. The covered portrait still waits behind its curtain, but London has given you another place to look: a small theatre glowing at the end of a dark street.",
         "Inside, the audience settles. You hear the orchestra tuning and feel the old question return: is a beautiful moment valuable because it is real, or because it can be admired?"
       ],
       visual: { location: "theatreStage" },
@@ -742,7 +757,7 @@ export const STORY_DATA = {
       location: "The theatre foyer",
       paragraphs: [
         "The manager tells you about the young actress who plays the lead. He calls her Juliet, Ophelia, Rosalind, and a dozen other names before he finally says her own: Sibyl Vane.",
-        "To the theatre, she is a collection of roles. To you, she is beginning to become a person."
+        "To the theatre, she is a collection of roles. And to you?"
       ],
       terms: ["actress", "role", "performance"],
       prompt: "What do you want to know first?",
@@ -759,7 +774,7 @@ export const STORY_DATA = {
         {
           id: "ask-about-sibyl",
           label: "Ask about Sibyl herself.",
-          description: "The roles matter, but you want to hear the name of the woman who plays them.",
+          description: "You know her name. Now you want to hear about her life beyond the stage.",
           nextScene: "c2-many-heroines",
           effects: { conscience: 1, flags: { c2PersonSeen: true } },
           reflection: "You asked for Sibyl's own story, not only the theatre's story about her."
@@ -782,7 +797,7 @@ export const STORY_DATA = {
         { when: { flag: "c2RoleFirst" }, text: "You collect the names of the heroines in your mind, as if the list could explain your feeling." },
         { when: { flag: "c2PersonSeen" }, text: "You notice the pause between the roles and wonder what Sibyl needs when nobody is applauding." }
       ],
-      terms: ["heroine", "illusion", "audience", "devotion"],
+      terms: ["heroine", "illusion", "audience", "devotion", "role", "explain", "between scenes"],
       nextScene: "c2-tell-basil-henry",
       sourceNote: "The contrast between Sibyl's roles and her offstage life is a B1 adaptation of Wilde's theatre motif, not a quotation."
     },
@@ -840,7 +855,7 @@ export const STORY_DATA = {
           description: "You let Sibyl finish. Her ordinary details matter as much as her extraordinary roles.",
           nextScene: "c2-engagement",
           effects: { conscience: 1, flags: { c2RespectfulPromise: true, c2EngagementAnnounced: true } },
-          reflection: "You listened to Sibyl as a person before answering her feeling."
+          reflection: "You let Sibyl finish before you answered her."
         },
         {
           id: "stay-inside-the-dream",
@@ -878,7 +893,7 @@ export const STORY_DATA = {
       ],
       terms: ["engagement", "promise", "scandal", "ordinary"],
       nextScene: "c2-final-performance",
-      sourceNote: "The public engagement follows Wilde's Chapter V, while the reflections make earlier attitudes visible."
+      sourceNote: "Henry learns of the engagement in Chapter IV and Basil in Chapter VI. In this version, the news spreads through the theatre too."
     },
     "c2-final-performance": {
       chapterId: "chapter-2",
@@ -895,9 +910,9 @@ export const STORY_DATA = {
         { when: { flag: "c2RoleFirst" }, text: "You search for the heroine you admired, and the search makes the woman before you seem suddenly distant." },
         { when: { flag: "c2PersonSeen" }, text: "You recognise the risk of loving an image: Sibyl has given you a truth that the performance could never give." }
       ],
-      terms: ["performance", "applause", "pretend", "distant"],
+      terms: ["performance", "applause", "pretend", "distant", "role", "recognise", "thin and uncertain"],
       nextScene: "c2-backstage-choice",
-      sourceNote: "Sibyl's final performance of Romeo and Juliet and Dorian's shock adapt Wilde's Chapter VII; the narration is newly written for B1 readers."
+      sourceNote: "Sibyl's performance of Romeo and Juliet and Dorian's shock adapt Wilde's Chapter VII. The words are new."
     },
     "c2-backstage-choice": {
       chapterId: "chapter-2",
@@ -916,11 +931,11 @@ export const STORY_DATA = {
       choices: [
         {
           id: "judge-the-performance",
-          label: "Judge the performance.",
-          description: "You speak with cruelty because the actress failed to protect the dream you wanted.",
+          label: "Speak harshly about her performance.",
+          description: "You tell Sibyl you loved her as Juliet. Tonight, you say, you could hardly bear to watch her.",
           nextScene: "c2-the-morning-after",
           effects: { reputation: 1, conscience: -2, portrait: 1, storyFacts: { c2FinalResponse: "cruel" }, flags: { c2FinalCruel: true } },
-          reflection: "You judged Sibyl for losing the performance that first attracted you."
+          reflection: "You judged Sibyl by how she acted that night."
         },
         {
           id: "stay-and-listen",
@@ -952,16 +967,16 @@ export const STORY_DATA = {
         "The morning closes this part of your story. The next chapter begins with the consequence of what happened here."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "The news is clear: Sibyl Vane is dead. The consequence is stated plainly, without a method or a graphic description." },
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "The news is clear: Sibyl Vane is dead." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Lord Henry treats the news as another story, but you cannot make it into a performance. Grief is now part of what you carry.", sensitive: true },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl is alive, but the promise has ended. She chooses distance from the theatre of your admiration and begins to make a life outside it." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl is alive. She agrees to continue only with clear boundaries: her work, her voice, and her ordinary life must remain her own." }
       ],
-      terms: ["consequence", "portrait", "grief", "estranged", "ordinary"],
+      terms: ["consequence", "portrait", "grief", "estranged", "ordinary", "silence"],
       contentWarning: {
         when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } },
         title: "A difficult aftermath",
-        message: "This ending includes a character's death and grief. The account is factual and non-graphic. You can continue, skip the sensitive description, or pause without changing your progress.",
+        message: "This part may mention death or loss, even in the shorter version. You can pause here.",
         canSkip: true
       },
       nextScene: null,
@@ -984,7 +999,7 @@ export const STORY_DATA = {
       paragraphs: [
         "The morning is quiet, but it does not feel peaceful. London moves outside the windows while the house keeps yesterday's questions inside.",
         "The covered portrait remains where you left it. It is not visible, yet it has become part of the room's silence. The next question is not what happened in the theatre. It is what you will do with what can still be seen.",
-        "A servant announces Basil Hallward. For a moment, the old studio friendship seems closer than the locked door of the room above."
+        "A servant announces Basil Hallward. For a moment, you remember how easy it was to talk to Basil in the studio."
       ],
       conditionalText: [
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "You carry grief and responsibility without allowing either one to become a performance." },
@@ -994,9 +1009,9 @@ export const STORY_DATA = {
         { when: { not: { flag: "defendedBasil" } }, text: "Basil's arrival feels less secure. He is still caring, but you do not know what he will ask for." },
         { when: { minPortrait: 2 }, text: "The covered image presses against your thoughts with the force of an active warning." }
       ],
-      terms: ["portrait", "grief", "responsibility", "distant", "honesty"],
+      terms: ["portrait", "grief", "responsibility", "distant", "honesty", "avoid", "silence"],
       nextScene: "c3-basil-arrives",
-      sourceNote: "The breakfast-after-the-aftermath opening is based on Wilde's Chapter IX. The different mornings imagine what might follow."
+      sourceNote: "Basil’s visit draws on Chapter IX of the novel. The different mornings imagine what might follow."
     },
     "c3-basil-arrives": {
       chapterId: "chapter-3",
@@ -1013,9 +1028,9 @@ export const STORY_DATA = {
       conditionalText: [
         { when: { flag: "defendedBasil" }, text: "Basil remembers that you stood beside him once. He does not claim that this gives him every private thought." },
         { when: { any: [{ flag: "heardHenry" }, { flag: "acceptedIdea" }] }, text: "When you begin to explain, Basil recognises some of Henry's confident language in your voice." },
-        { when: { not: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } } }, text: "Because Sibyl is alive, Basil asks about the damage and the distance rather than assuming a final loss." }
+        { when: { not: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } } }, text: "Basil asks what happened between you and Sibyl, and what has changed since that night." }
       ],
-      terms: ["trust", "responsibility", "consequence", "excuse", "honest"],
+      terms: ["trust", "responsibility", "consequence", "excuse", "honest", "explain", "recognise", "silence"],
       prompt: "How do you answer Basil's concern?",
       decisionLabel: "Answer the friend or manage the room?",
       choices: [
@@ -1033,7 +1048,7 @@ export const STORY_DATA = {
           description: "You use a calm story about art, feeling, and circumstances to make the morning seem simple.",
           nextScene: "c3-basil-questions",
           effects: { reputation: 1, conscience: -1, portrait: 1, storyFacts: { basilSuspicion: "suspects" } },
-          reflection: "You made the room easier to control, but Basil heard Henry's framing inside your explanation."
+          reflection: "You gave Basil a calm account of what happened."
         },
         {
           id: "ask-for-trust",
@@ -1062,10 +1077,10 @@ export const STORY_DATA = {
         { when: { flag: "defendedBasil" }, text: "Basil says, 'You stood beside me once. I am not asking for every private thought. I am asking whether I may believe what you tell me.'" },
         { when: { not: { flag: "defendedBasil" } }, text: "Basil says, 'Perhaps I no longer know what you want from me. I would rather hear a difficult truth than a beautiful answer.'" },
         { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "He notices that you are watching the covered area instead of listening to him." },
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Basil names grief and responsibility without asking you to repeat the circumstances of the loss." },
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Basil speaks of grief and of your part in it. He asks for no details." },
         { when: { any: [{ storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "He says that a living person's boundary is not an artistic disappointment that you can explain away." }
       ],
-      terms: ["trust", "private", "truth", "grief", "responsibility", "doubt"],
+      terms: ["trust", "private", "truth", "grief", "responsibility", "doubt", "explain", "explain away", "silence"],
       nextScene: "c3-behind-the-screen",
       sourceNote: "Basil's request for the former Dorian and his concern about Henry are based on Chapter IX. The compact B1 dialogue is original."
     },
@@ -1084,10 +1099,9 @@ export const STORY_DATA = {
       conditionalText: [
         { when: { flag: "studiedPortrait" }, text: "You remember the small line near the painted mouth. You have already seen the warning, and you do not want Basil to see what you saw." },
         { when: { flag: "avoidedPortrait" }, text: "You avoided the portrait before. Now the covered shape makes avoidance feel like a decision made in front of another person." },
-        { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "Basil is no longer casual about the screen. He waits for an answer." },
-        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil already knows that you are concealing something, but he still leaves the choice of words to you." }
+        { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "Basil is no longer casual about the screen. He waits for an answer." }
       ],
-      terms: ["screen", "reveal", "cover", "permission", "suspicion", "witness"],
+      terms: ["screen", "reveal", "cover", "permission", "suspicion", "witness", "recognise", "avoid"],
       prompt: "How do you respond to Basil's request?",
       decisionLabel: "Face the evidence or protect it?",
       choices: [
@@ -1116,7 +1130,7 @@ export const STORY_DATA = {
           reflection: "You named the danger without giving Basil the image itself."
         }
       ],
-      sourceNote: "Dorian blocking Basil from the screened portrait is based on Chapter IX. The partial answers leave the changed face unseen."
+      sourceNote: "Basil asks to see his painting in Chapter IX of Wilde’s novel. Here, you decide how to answer."
     },
     "c3-the-expression": {
       chapterId: "chapter-3",
@@ -1126,19 +1140,29 @@ export const STORY_DATA = {
       location: "A quiet room beside the covered portrait",
       visual: { location: "dorianHouse" },
       paragraphs: [
+        { when: { all: [
+          { storyFact: { key: "basilSuspicion", value: "clear" } },
+          { choice: { sceneId: "c3-behind-the-screen", choiceId: "name-the-danger-without-showing-it" } }
+        ] }, text: "Basil already knows that you are concealing something, but he still leaves the choice of words to you." },
         "For a short time you are alone. Basil remains nearby, but he cannot see the face behind the cover.",
-        "You look at the portrait. The painted mouth still carries its small warning. The eyes are harder to meet now, not because they have become a new face, but because your explanations have begun to sound like excuses.",
+        {
+          text: "You look at the portrait. The painted mouth still carries its small warning. The eyes are harder to meet now, not because they have become a new face, but because your explanations have begun to sound like excuses.",
+          readings: [
+            { when: { not: { minPortrait: 1 } }, text: "You look at the portrait. The painted face has not changed. The eyes are harder to meet now, not because they have become a new face, but because your explanations have begun to sound like excuses." },
+            { when: { flag: "avoidedPortrait" }, text: "You look at the portrait. You notice a small warning near the painted mouth. The eyes are harder to meet now, not because they have become a new face, but because your explanations have begun to sound like excuses." }
+          ]
+        },
         "The image answers nothing. It only keeps the evidence in the room with you."
       ],
       conditionalText: [
-        { when: { minPortrait: 2 }, text: "The existing warning is already clear. This moment gives it a heavier meaning, not a new shape." },
-        { when: { not: { minPortrait: 2 } }, text: "The portrait has not reached the strongest visible warning, but the act of hiding it makes the unchanged image more threatening." },
+        { when: { minPortrait: 2 }, text: "The existing warning is already clear. The face has not changed. Yet its meaning seems darker now." },
+        { when: { not: { minPortrait: 2 } }, text: "The paint has not changed. Yet the portrait frightens you more now that you have hidden it." },
         { when: { flag: "studiedPortrait" }, text: "The line near the painted mouth echoes the first detail you chose to study in Basil's studio." },
         { when: { flag: "avoidedPortrait" }, text: "You are tempted to look away again. The cover makes that easier, but it does not make the question disappear." }
       ],
-      terms: ["expression", "evidence", "excuse", "portrait", "warning"],
+      terms: ["expression", "evidence", "excuse", "portrait", "warning", "unchanged", "hide"],
       nextScene: "c3-the-old-schoolroom",
-      sourceNote: "The altered expression and the portrait as judgement adapt Chapters IX–X. The first clear change comes after the locked-schoolroom event."
+      sourceNote: "This private look at the portrait draws on Chapters IX and X of Wilde’s novel."
     },
     "c3-the-old-schoolroom": {
       chapterId: "chapter-3",
@@ -1153,11 +1177,11 @@ export const STORY_DATA = {
         "The portrait is not safe in the room where friends can find it. You decide what kind of safety you want."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil already knows that the room contains a private reason. The lie about the door will not be easy to make." },
+        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil already knows you have a reason to keep the room private. The lie about the door will not be easy to make." },
         { when: { flag: "defendedBasil" }, text: "Because you once protected Basil's work, excluding him now feels like a choice with a personal cost." },
         { when: { any: [{ storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "The locked room feels especially dangerous because secrecy is also being kept from a living person whose boundaries matter." }
       ],
-      terms: ["room", "key", "cover", "private", "permission", "secret"],
+      terms: ["room", "key", "cover", "private", "permission", "secret", "safe", "hide", "rule", "schoolroom"],
       prompt: "Why and how do you hide the portrait?",
       decisionLabel: "Turn fear into a rule",
       choices: [
@@ -1198,8 +1222,8 @@ export const STORY_DATA = {
       visual: { location: "secretRoom" },
       paragraphs: [
         "The portrait is now in the old schoolroom. The key stays with you. The room is private because you have made it private.",
-        "For the first time, the image gives back more than a warning. The same Dorian looks from the canvas, but the harmony of the face is reduced. The eyes and mouth carry a harder transition, and a trace of tiredness makes the expression seem older than it should.",
-        "There is no grotesque horror in the room. There is only evidence, and the rule you have built around it."
+        "For the first time, the image gives back more than a warning. The same Dorian looks from the canvas, but the harmony of the face is reduced. The eyes look harder, the mouth less gentle. A trace of tiredness makes the face look older than it should.",
+        "Even now, you recognise your own eyes in the painted face. There is only evidence, and the rule you have built around it."
       ],
       conditionalText: [
         { when: { storyFact: { key: "basilSuspicion", value: "uneasy" } }, text: "You call the secret private while Basil has already noticed that something in you is changing." },
@@ -1208,7 +1232,7 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl's distance reminds you that privacy can protect a boundary, but it can also hide the harm that made the boundary necessary." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Because Sibyl is still close to you, the secret feels more costly. Closeness creates an expectation of honesty." }
       ],
-      terms: ["lock", "key", "private", "evidence", "expression", "consequence", "dishonesty"],
+      terms: ["lock", "key", "private", "evidence", "expression", "consequence", "dishonesty", "hide", "rule", "accuse", "schoolroom"],
       nextScene: "c3-henrys-note",
       sourceNote: "The locked room and Dorian's decision to keep the key are based on Chapter X. The rules and first description of the changed portrait are newly written."
     },
@@ -1230,9 +1254,9 @@ export const STORY_DATA = {
         { when: { flag: "challengedHenry" }, text: "You hear the same argument you questioned in the garden, now dressed in a more attractive form." },
         { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "The book offers an elegant escape from the unanswered problem you have left between yourself and Basil." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Henry's voice could turn grief into something to outgrow. You remain responsible for what happened and for how you respond." },
-        { when: { any: [{ storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "Henry could make relationship difficulty sound like an aesthetic story. The people involved would still have to live with it." }
+        { when: { any: [{ storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "Henry could make the trouble between you sound like a work of art. The people involved would still have to live with it." }
       ],
-      terms: ["influence", "escape", "fascination", "question", "responsibility", "key", "portrait"],
+      terms: ["influence", "escape", "fascination", "question", "responsibility", "key", "portrait", "help", "avoid"],
       prompt: "What do you do with Henry's influence?",
       decisionLabel: "Accept, question, or escape",
       choices: [
@@ -1255,7 +1279,7 @@ export const STORY_DATA = {
         {
           id: "use-it-as-an-escape",
           label: "Use it as an escape.",
-          description: "You choose the book as a place to hide your attention from Basil, Sibyl, and the portrait.",
+          description: "You lose yourself in the book to avoid thinking about Basil, Sibyl and the portrait.",
           nextScene: "c3-the-book-on-the-table",
           effects: { reputation: 1, portrait: 1, storyFacts: { yellowBookResponse: "escape" } },
           reflection: "You used Henry's influence as a shelter from the questions waiting upstairs."
@@ -1282,12 +1306,12 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "yellowBookResponse", value: "questioned" } }, text: "You can question the book and still feel its influence waiting for another evening." },
         { when: { storyFact: { key: "yellowBookResponse", value: "escape" } }, text: "The book gives you somewhere to look while the locked portrait keeps looking back." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Sibyl's death remains part of the responsibility you carry. You remember the loss without returning to that morning." },
-        { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl remains alive and distant. Her status is not changed by the room, the key, or the book." },
-        { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl remains alive and close under pressure. The secret is still yours, and the relationship is not a reward." }
+        { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl has a life of her own now. Neither the key nor the book can bring you closer to her." },
+        { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl remains alive and close under pressure. You are still keeping the secret from her." }
       ],
-      terms: ["book", "key", "influence", "private", "portrait", "future", "consequence"],
+      terms: ["book", "key", "influence", "private", "portrait", "future", "consequence", "fascination", "suspicion", "schoolroom"],
       nextScene: null,
-      sourceNote: "The yellow-book hook follows Chapter X's immediate sequence; the contrast between public beauty, the locked room, and long-term influence is supported by Chapters X–XI. The next chapter grows from this tension."
+      sourceNote: "In Chapter X of Wilde’s novel, Dorian locks the portrait away. In Chapter XI, we see how long the yellow book holds his attention."
     },
     "c4-years-begin": {
       chapterId: "chapter-4",
@@ -1307,9 +1331,9 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "yellowBookResponse", value: "escape" } }, text: "You use the book deliberately when a difficult thought comes too close. Its pages give you somewhere else to look." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Sibyl remains part of memory, grief, and responsibility. You carry the fact of the loss." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl is alive and independent. She is no longer waiting for you, and her life has learned to continue at a distance." },
-        { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl remains part of your life, but years have changed the relationship. Closeness now includes distance, boundaries, and questions you avoid." }
+        { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl is still part of your life, but things have changed between you. Closeness now includes distance, boundaries, and questions you avoid." }
       ],
-      terms: ["book", "key", "portrait", "private", "habit", "influence", "grief", "responsibility", "distant", "boundary"],
+      terms: ["book", "key", "portrait", "private", "habit", "influence", "grief", "responsibility", "distant", "boundary", "avoid", "schoolroom"],
       nextScene: "c4-the-book-as-habit",
       sourceNote: "Wilde's Chapter XI supplies the long-term book influence and unchanged appearance; the shorter passage carries that influence into a new period."
     },
@@ -1321,8 +1345,8 @@ export const STORY_DATA = {
       location: "Rooms that change around you",
       visual: { location: "dorianHouse" },
       paragraphs: [
-        "Over the next few years, the book appears in different rooms and beside different evenings. Sometimes you read it with attention. Sometimes you open it only to postpone another thought.",
-        "You kept returning to its pages. You used to think that an idea was powerful because it was beautiful. You had begun to notice that a beautiful idea could also become an excuse.",
+        "Over the next few years, the book appears in different rooms, evening after evening. Sometimes you read it with attention. Sometimes you open it only to postpone another thought.",
+        "You keep returning to its pages. You used to think that an idea was powerful because it was beautiful. Now you begin to see how easily a beautiful idea can become an excuse.",
         "Although your public face remains young and calm, the locked schoolroom keeps another kind of evidence upstairs. The distance between what people see and what you know becomes easier to maintain, and harder to explain."
       ],
       conditionalText: [
@@ -1330,9 +1354,9 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "yellowBookResponse", value: "questioned" } }, text: "Questioning the book has not stopped its influence. An argument can remain a habit even after the answer is uncertain." },
         { when: { storyFact: { key: "yellowBookResponse", value: "escape" } }, text: "When the private evidence becomes difficult, the book offers a familiar way to look away." }
       ],
-      terms: ["influence", "habit", "appearance", "unchanged", "evidence", "public", "private", "avoid", "consequence", "question"],
+      terms: ["influence", "habit", "appearance", "unchanged", "evidence", "public", "private", "avoid", "consequence", "question", "excuse", "philosophy", "explain", "postpone", "schoolroom"],
       nextScene: "c4-house-open",
-      sourceNote: "The repeated reading and long time compression adapt Wilde's Chapter XI into a short B1-friendly narrative transition."
+      sourceNote: "In Chapter XI of Wilde’s novel, Dorian returns to the same book again and again as the years pass."
     },
     "c4-house-open": {
       chapterId: "chapter-4",
@@ -1346,7 +1370,7 @@ export const STORY_DATA = {
         "People enjoy your company because you make an evening feel complete. Your beauty protects the public story: a young man can be admired, forgiven, or simply believed more easily than a tired one.",
         "The pleasure is real, but it does not explain what happens upstairs. You decide how much of the evening will belong to other people and how much will be arranged around your control."
       ],
-      terms: ["appearance", "reputation", "public", "private", "influence", "consequence"],
+      terms: ["appearance", "reputation", "public", "private", "influence", "consequence", "explain"],
       prompt: "How do you use the evening?",
       decisionLabel: "Welcome, perform, or protect yourself",
       choices: [
@@ -1385,16 +1409,16 @@ export const STORY_DATA = {
       location: "Dorian's house, after his twenty-fifth year",
       visual: { location: "dorianHouse" },
       paragraphs: [
-        "After his twenty-fifth year, the room begins to change around you. A conversation stops when you approach. Someone leaves early. An invitation is mentioned, then not explained.",
+        "After your twenty-fifth birthday, the room begins to change around you. A conversation stops when you approach. Someone leaves early. An invitation is mentioned, then not explained.",
         "You hear a story that may be false, but the uncertainty is already changing the room. People have observed a pattern of absences and distance. They have not proved what the pattern means.",
         "Your young face makes some people doubt the rumour. It does not make the rumour impossible, and public opinion is not the same as truth."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "basilSuspicion", value: "uneasy" } }, text: "Basil once sensed that something was wrong. The memory is an unease, not a knowledge of the secret." },
+        { when: { storyFact: { key: "basilSuspicion", value: "uneasy" } }, text: "Basil once sensed that something was wrong. The memory still troubles Basil. He does not know the secret." },
         { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "Basil believed you were deliberately hiding something serious. He still did not know what the secret was." },
-        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil clearly understood that you were concealing a serious secret, but he had not seen the portrait and did not know its truth." }
+        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil knew you were hiding something serious, but he had not seen how his painting had changed." }
       ],
-      terms: ["rumour", "reputation", "evidence", "appearance", "public", "distance", "invitation", "observe", "truth", "suspicion"],
+      terms: ["rumour", "doubt (verb)", "reputation", "evidence", "appearance", "public", "distance", "invitation", "observe", "truth", "suspicion", "hide", "explain"],
       prompt: "How do you answer a story that may be false, but is already changing the room?",
       decisionLabel: "Observe, manage, or perform",
       choices: [
@@ -1423,7 +1447,7 @@ export const STORY_DATA = {
           reflection: "You made the rumour entertaining, which made its uncertainty easier to ignore."
         }
       ],
-      sourceNote: "The uncertain social rumours and distance adapt Wilde's Chapter XI without inventing a detailed crime; each response shows a different way to face uncertainty."
+      sourceNote: "In Chapter XI of Wilde’s novel, rumours follow Dorian through London society. How much of what people say can they actually prove?"
     },
     "c4-chosen-pleasure": {
       chapterId: "chapter-4",
@@ -1433,7 +1457,7 @@ export const STORY_DATA = {
       location: "A later evening in Dorian's house",
       visual: { location: "dorianHouse" },
       paragraphs: [
-        "Another season passed. You choose one room instead of a catalogue of rooms, one experience instead of every beautiful object that could be collected.",
+        "Another season passes. You choose one room instead of a catalogue of rooms, one experience instead of every beautiful object that could be collected.",
         "The question is not whether music, perfume, jewels, or cloth are good or bad. The question is how you use beauty when an inward question refuses to leave.",
         "The house offers many ways to arrange memory. You choose the use that will shape this evening."
       ],
@@ -1460,7 +1484,7 @@ export const STORY_DATA = {
         {
           id: "beauty-as-shield",
           label: "Make beauty a shield.",
-          description: "You choose jewellery and textiles that make the room impossible to question and your own question easier to avoid.",
+          description: "You fill the room with jewels and fine cloth. Who would question your taste? For a while, you can forget the question that troubles you.",
           nextScene: "c4-locked-room-again",
           effects: { reputation: 1, conscience: -1, portrait: 1 },
           reflection: "You used visible beauty to protect yourself from an inward question."
@@ -1486,17 +1510,17 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl's independent life is another reminder that your private rituals do not control other people's boundaries." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl's continuing presence makes the locked room harder to call harmless. Closeness makes the hidden evidence more costly." }
       ],
-      terms: ["private", "portrait", "unchanged", "evidence", "ritual", "compare", "responsibility", "grief", "boundary"],
+      terms: ["private", "portrait", "unchanged", "evidence", "ritual", "compare", "responsibility", "grief", "boundary", "schoolroom"],
       prompt: "How do you meet the portrait?",
-      decisionLabel: "Name, control, or cover",
+      decisionLabel: "Look, control, or cover",
       choices: [
         {
           id: "name-the-change",
-          label: "Name one visible change.",
-          description: "You look directly and say what is different, without pretending that naming it solves anything.",
+          label: "Look for one visible change.",
+          description: "Look closely. What seems different to you?",
           nextScene: "c4-face-in-mirror",
           effects: { reputation: 0, conscience: 1, portrait: 1 },
-          reflection: "You looked directly at the evidence and named one change."
+          reflection: "You chose to look for one change in the portrait."
         },
         {
           id: "control-the-comparison",
@@ -1531,16 +1555,16 @@ export const STORY_DATA = {
       effects: { storyFacts: { portraitStageUnlock: "stage-4" } },
       paragraphs: [
         "The change has grown through repeated years, repeated choices, repeated concealment, and repeated returns to this room.",
-        "The portrait has reached a harder stage. The eyes and mouth are more watchful. A restrained fatigue touches the face, and some of its harmony has been lost.",
-        "The change is still human and recognisably Dorian. It is not grotesque and it is not final. Your living face remains young while the painting keeps the history that your appearance refuses to show.",
+        "The eyes and mouth are more watchful. A restrained fatigue touches the face, and some of its harmony has been lost.",
+        "You would know that face anywhere. It is your own. Your living face remains young while the painting keeps the history that your appearance refuses to show.",
         "The image has changed, though the room holds the evidence and the key remains in your hand."
       ],
       conditionalText: [
         { when: { behaviourProfile: "self-examining" }, text: "You have looked for specifics and shared some experiences, but attention does not erase consequence." },
-        { when: { behaviourProfile: "divided" }, text: "Public control and private examination have coexisted for years. Neither side has cancelled the other." },
+        { when: { behaviourProfile: "divided" }, text: "For years you have kept control in public and questioned yourself in private. You still do both." },
         { when: { behaviourProfile: "pleasure-as-escape" }, text: "Beauty, wit, and concealment have repeatedly helped you avoid difficult questions. Avoidance has still left a record." }
       ],
-      terms: ["consequence", "portrait", "evidence", "unchanged", "recognisable", "human", "private", "history", "key"],
+      terms: ["consequence", "portrait", "evidence", "unchanged", "recognisable", "human", "private", "history", "key", "appearance", "avoid", "fatigue"],
       nextScene: "c4-later-invitation",
       sourceNote: "Time and behaviour gather here into one visible change in the portrait."
     },
@@ -1558,10 +1582,10 @@ export const STORY_DATA = {
       ],
       conditionalText: [
         { when: { behaviourProfile: "self-examining" }, text: "You have repeatedly looked for specifics or shared experience, but that attention does not erase the consequences gathering around you." },
-        { when: { behaviourProfile: "divided" }, text: "Public control and private examination remain divided inside the same polished evening." },
+        { when: { behaviourProfile: "divided" }, text: "All evening, you seem perfectly at ease. Yet you keep questioning yourself." },
         { when: { behaviourProfile: "pleasure-as-escape" }, text: "Beauty, wit, and concealment have repeatedly been used to avoid difficult questions, and distance has begun to answer for them." }
       ],
-      terms: ["invitation", "distance", "reputation", "appearance", "public", "private", "consequence", "evidence", "rumour"],
+      terms: ["invitation", "distance", "reputation", "appearance", "public", "private", "consequence", "evidence", "rumour", "proof", "avoid", "explain"],
       nextScene: "c4-threshold",
       sourceNote: "The withheld invitation and social distance adapt Wilde's Chapter XI; your manner changes the feeling of the scene, not the facts."
     },
@@ -1575,20 +1599,20 @@ export const STORY_DATA = {
       paragraphs: [
         "Years have passed. You still look young, and people still read that face before they read the distance around it.",
         "Upstairs, the changed portrait remains in the locked schoolroom. It is harder around the eyes and mouth, watchful and tired in a way the living face is not.",
-        "Basil has heard enough to want to speak with you. He has sent a message and announced his concern, but he has not seen the portrait, entered the secret room, or witnessed the truth behind the locked door.",
+        "Basil has heard enough to want to speak with you. He has sent you a message. But he has never seen how his painting has changed.",
         "You understand that a difficult conversation may be approaching. The door before it is still closed."
       ],
       conditionalText: [
         { when: { behaviourProfile: "self-examining" }, text: "You have tried to look closely at what happened. Looking closely has not made the approaching conversation unnecessary." },
-        { when: { behaviourProfile: "divided" }, text: "You have lived between public control and private examination. Basil's message reaches both sides of that life." },
+        { when: { behaviourProfile: "divided" }, text: "In company, you know what to say. Alone, you question yourself. Basil’s message reaches both sides of you." },
         { when: { behaviourProfile: "pleasure-as-escape" }, text: "You have often used beauty and wit to return to public life. This time, the unanswered question is waiting at the door." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Sibyl remains part of memory, grief, and responsibility. You carry the loss into this room." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl remains alive with an independent life beyond your choices; distance is not a promise that she will return." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl remains part of your changing life, with boundaries and ordinary questions that cannot be replaced by a perfect romance." }
       ],
-      terms: ["unchanged", "portrait", "private", "public", "consequence", "message", "concern", "distance", "responsibility", "boundary"],
+      terms: ["unchanged", "portrait", "private", "public", "consequence", "message", "concern", "distance", "responsibility", "boundary", "schoolroom"],
       nextScene: null,
-      sourceNote: "Chapter IV ends before Wilde's Chapter XII confrontation. Basil's announced concern is a threshold for future Chapter V, not the confrontation itself."
+      sourceNote: "Chapter IV ends before Wilde's Chapter XII confrontation. Basil's message prepares the way for the confrontation in Chapter V."
     },
     "c5-fog-at-the-door": {
       chapterId: "chapter-5",
@@ -1599,16 +1623,16 @@ export const STORY_DATA = {
       paragraphs: [
         "Late at night, cold fog presses against the door of the house. It is the eve of your thirty-eighth birthday, but the house does not feel ready for a celebration.",
         "Basil Hallward has been waiting to speak with you before he leaves London. He has come because rumours, distance, and your silence have become too difficult to ignore.",
-        "Your living face still looks young. Upstairs, the changed portrait remains locked in the old schoolroom. Basil has not seen it, entered the room, or witnessed the truth behind the door."
+        "Your living face still looks young. Upstairs, the changed portrait remains locked in the old schoolroom. Basil has not seen what has happened to his painting behind that locked door."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "basilSuspicion", value: "uneasy" } }, text: "Basil has sensed that something is wrong. Unease is not knowledge of the supernatural portrait." },
-        { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "Basil believes you are deliberately hiding something serious. He still does not know about the portrait." },
-        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil knows that the concealment is serious and deliberate. He has not seen the portrait and does not know its truth." }
+        { when: { storyFact: { key: "basilSuspicion", value: "uneasy" } }, text: "Basil has sensed that something is wrong." },
+        { when: { storyFact: { key: "basilSuspicion", value: "suspects" } }, text: "Basil believes you are deliberately hiding something serious. He still does not know what has happened to his painting." },
+        { when: { storyFact: { key: "basilSuspicion", value: "clear" } }, text: "Basil knows that the concealment is serious and deliberate. He has not seen the change in the face he painted." }
       ],
-      terms: ["fog", "birthday", "concern", "rumour", "young", "portrait", "locked", "witness", "truth", "unease", "suspicion", "concealment"],
+      terms: ["fog", "birthday", "concern", "rumour", "young", "portrait", "locked", "witness", "truth", "unease", "suspicion", "concealment", "hide", "the eve of", "silence", "schoolroom"],
       nextScene: "c5-what-people-say",
-      sourceNote: "The late-night threshold and Basil's concern adapt the opening movement of Wilde's Chapter XII; Basil has not yet seen the portrait."
+      sourceNote: "The late-night threshold and Basil's concern adapt the opening movement of Wilde's Chapter XII; Basil has not yet seen the changed portrait."
     },
     "c5-what-people-say": {
       chapterId: "chapter-5",
@@ -1622,7 +1646,7 @@ export const STORY_DATA = {
         "Your young face makes the worst stories hard for Basil to believe. He wants truth rather than gossip, but he also wants to believe that the friend he painted is still someone he can reach."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "yellowBookResponse", value: "accepted" } }, text: "You can almost hear an elegant idea turning social harm into a permission to remain untouched." },
+        { when: { storyFact: { key: "yellowBookResponse", value: "accepted" } }, text: "You can almost hear an elegant idea turning the harm you have done into an excuse to stay as you are." },
         { when: { storyFact: { key: "yellowBookResponse", value: "questioned" } }, text: "You remember that an attractive idea can still become an excuse when it avoids responsibility." },
         { when: { storyFact: { key: "yellowBookResponse", value: "escape" } }, text: "The old habit of abstraction offers a polished way to look away from the personal question." },
         { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "The memory of loss makes the difference between a rumour and a consequence harder to ignore." },
@@ -1632,9 +1656,9 @@ export const STORY_DATA = {
         { when: { behaviourProfile: "divided" }, text: "Public control and private fear meet in the same quiet room." },
         { when: { behaviourProfile: "pleasure-as-escape" }, text: "You know how easily a polished answer can move a conversation away from the person who is asking." }
       ],
-      terms: ["rumour", "evidence", "reputation", "appearance", "public", "private", "truth", "gossip", "responsibility", "consequence", "distance", "boundary", "escape"],
+      terms: ["rumour", "evidence", "reputation", "appearance", "public", "private", "truth", "gossip", "responsibility", "consequence", "distance", "boundary", "escape", "proof", "explain", "excuse", "avoid"],
       nextScene: "c5-answer-basil",
-      sourceNote: "The broad social rumours compress Wilde's Chapter XII without reproducing its long catalogue or inventing detailed crimes."
+      sourceNote: "In Chapter XII of Wilde’s novel, Basil tells Dorian what people in London are saying about him."
     },
     "c5-answer-basil": {
       chapterId: "chapter-5",
@@ -1646,7 +1670,7 @@ export const STORY_DATA = {
         "Basil looks at you for a long moment. 'I do not believe every story,' he says. 'But I cannot pretend that nothing has changed. What have you actually seen, and what do you only deny because it is unpleasant?'",
         "He asks for an answer, not a performance. The question is whether you will separate evidence from gossip, defend the public name, or attack the person who brought the rumours to your door."
       ],
-      terms: ["evidence", "deny", "accuse", "reputation", "truth", "rumour", "question", "public", "gossip", "performance"],
+      terms: ["separate evidence from gossip", "evidence", "deny", "accuse", "reputation", "truth", "rumour", "question", "public", "gossip", "performance"],
       prompt: "How do you answer Basil's concern?",
       decisionLabel: "Evidence, reputation, or attack",
       choices: [
@@ -1660,7 +1684,7 @@ export const STORY_DATA = {
         },
         {
           id: "defend-the-public-name",
-          label: "Defend the public name.",
+          label: "Defend your reputation.",
           description: "You protect the appearance that has always made other people believe you are innocent.",
           nextScene: "c5-show-you-the-truth",
           effects: { reputation: 1, conscience: 0, portrait: 0 },
@@ -1685,12 +1709,12 @@ export const STORY_DATA = {
       location: "The passage toward the old schoolroom",
       paragraphs: [
         "The rumours are no longer enough for either of you. You decide to move the conversation from what people say to what can be seen.",
-        "'You wanted to know,' you tell Basil. 'I will show you the truth.' The words are deliberate. They are dangerous because they cannot be taken back, but they are not yet violent.",
+        "'You wanted to know,' you tell Basil. 'I will show you the truth.' The words are deliberate. Only now do you feel the danger of having said them aloud.",
         "Basil follows you toward the locked schoolroom. He does not know what waits behind the door, and you do not explain the secret before you reach it."
       ],
-      terms: ["rumour", "evidence", "reveal", "truth", "dangerous", "locked", "secret", "door"],
+      terms: ["rumour", "evidence", "reveal", "truth", "dangerous", "locked", "secret", "door", "explain", "schoolroom"],
       nextScene: "c5-the-locked-room",
-      sourceNote: "Dorian's decision to replace gossip with evidence prepares Wilde's Chapter XII reveal without foreshadowing a weapon or promising violence."
+      sourceNote: "In Chapter XII of Wilde’s novel, Dorian wants Basil to see the truth for himself."
     },
     "c5-the-locked-room": {
       chapterId: "chapter-5",
@@ -1704,13 +1728,13 @@ export const STORY_DATA = {
         "Basil stops at the door. He has not seen the changed portrait. You can warn him, challenge him to look, or admit that your silence has protected harm as well as privacy.",
         "Whatever you say, the cover will be removed. No answer can avoid the reveal now."
       ],
-      terms: ["key", "room", "portrait", "cover", "private", "privacy", "harm", "reveal", "truth", "witness"],
-      prompt: "What do you say before you open the truth?",
+      terms: ["key", "room", "portrait", "cover", "private", "privacy", "harm", "reveal", "truth", "witness", "avoid", "silence", "schoolroom"],
+      prompt: "What do you say before you uncover the portrait?",
       decisionLabel: "Warn, challenge, or admit",
       choices: [
         {
           id: "warn-before-the-door",
-          label: "Warn him before the door.",
+          label: "Warn Basil before you go in.",
           description: "You tell Basil that the truth will be difficult, without making him responsible for what he is about to see.",
           nextScene: "c5-basil-sees",
           effects: { conscience: 1 },
@@ -1743,14 +1767,14 @@ export const STORY_DATA = {
       location: "The old schoolroom, with the portrait uncovered",
       effects: { storyFacts: { portraitStageUnlock: "stage-5" } },
       paragraphs: [
-        "You remove the cover. Basil recognises his own painting and Dorian's face.",
+        "You remove the cover. Basil recognises his own painting and your face.",
         "Then the painted face changes before you both. What appears there is worse than Basil expected.",
-        "Disbelief gives way to horror, grief, fear, and concern. For the first time, another person sees the damage Dorian has tried to hide. Basil understands the truth the portrait reveals, but he does not know every hidden detail of your life.",
+        "Disbelief gives way to horror, grief, fear, and concern. For the first time, another person sees the damage you have tried to hide. Basil understands the truth the portrait reveals, but he does not know every hidden detail of your life.",
         "You give him only a short account: a wish, a portrait, and years hidden behind a young face. You do not explain every supernatural rule."
       ],
-      terms: ["cover", "reveal", "portrait", "recognise", "witness", "damage", "grief", "fear", "concern", "truth", "hidden", "supernatural"],
+      terms: ["cover", "reveal", "portrait", "recognise", "witness", "damage", "grief", "fear", "concern", "truth", "hidden", "supernatural", "hide", "rule", "explain"],
       nextScene: "c5-basil-asks-for-change",
-      sourceNote: "Basil's witness adapts Wilde's Chapter XII. For the first time, another person sees the truth Dorian has tried to hide."
+      sourceNote: "Basil sees the portrait in Chapter XIII of Wilde’s novel. For the first time, another person sees the truth Dorian has tried to hide."
     },
     "c5-basil-asks-for-change": {
       chapterId: "chapter-5",
@@ -1759,19 +1783,19 @@ export const STORY_DATA = {
       title: "Basil Asks for Change",
       location: "The old schoolroom",
       paragraphs: [
-        "Basil looks from the portrait to your living face. He is frightened, but he does not turn the moment into a lesson. He speaks as a friend who has finally seen what you kept from him.",
+        "Basil looks from the portrait to your living face. You can see the fear in his face. He speaks as a friend who has finally seen what you kept from him.",
         "'Face what you have done,' he says. 'Stop hiding behind the room, the portrait, and your appearance. Change while change is still possible.'",
         "He admits that he once idealised you too much. That admission is his own responsibility, not yours. Basil does not promise easy forgiveness, and he does not take responsibility for your choices.",
         "Before you answer, his appeal remains in the room: responsibility is difficult, but the conversation is not over."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "His words touch the old loss without repeating its death. Grief can name responsibility, but it cannot repair the past." },
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "His words bring back the pain of losing Sibyl. Grief can name responsibility, but it cannot repair the past." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "He speaks of harm and boundaries. Sibyl is alive, but distance has still become a consequence." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "He speaks of secrecy and emotional distance. Sibyl remains part of your life, but closeness does not cancel responsibility." }
       ],
-      terms: ["portrait", "responsibility", "change", "hide", "forgiveness", "blame", "boundary", "distance", "consequence", "grief"],
+      terms: ["portrait", "responsibility", "change", "hide", "forgiveness", "blame", "boundary", "distance", "consequence", "grief", "appearance", "face (verb)"],
       nextScene: "c5-after-the-truth",
-      sourceNote: "Basil's appeal adapts Wilde's Chapter XIII while keeping him human, limited, and separate from a teacher or therapist role."
+      sourceNote: "Basil’s appeal here is based on Chapter XIII of Wilde’s novel."
     },
     "c5-after-the-truth": {
       chapterId: "chapter-5",
@@ -1783,14 +1807,14 @@ export const STORY_DATA = {
         "Basil does not ask you to explain every year. He asks for one honest answer about what you will do now.",
         "The portrait cannot speak for you. Neither can Basil. You can listen, shift responsibility toward the image and the man who painted it, or reject Basil's right to ask for change."
       ],
-      terms: ["truth", "responsibility", "blame", "portrait", "judge", "change", "answer", "listen"],
+      terms: ["truth", "responsibility", "blame", "portrait", "judge", "change", "answer", "listen", "honest", "explain"],
       prompt: "How do you answer after the truth is visible?",
       decisionLabel: "Listen, blame, or reject",
       choices: [
         {
           id: "listen-and-answer",
           label: "Listen and answer.",
-          description: "You hear Basil's concern and respond without promising redemption or asking him to solve you.",
+          description: "You listen and answer. You make no grand promises and do not ask Basil to change your life for you.",
           nextScene: "c5-final-response",
           effects: { conscience: 1 },
           reflection: "You listened to Basil and answered without promising redemption."
@@ -1812,7 +1836,7 @@ export const STORY_DATA = {
           reflection: "You rejected Basil's right to judge or ask for change."
         }
       ],
-      sourceNote: "The responses turn Basil's appeal into a final question without deciding his fate too soon."
+      sourceNote: "Your answer to Basil’s request leads to one more question."
     },
     "c5-final-response": {
       chapterId: "chapter-5",
@@ -1822,7 +1846,7 @@ export const STORY_DATA = {
       location: "At the door of the old schoolroom",
       paragraphs: [
         "The conversation has reached its final question. Basil has seen the portrait, asked for change, and heard your answer.",
-        "What you do now will decide whether he leaves with a broken trust, remains for limited human support, or is threatened into silence."
+        "Basil waits. What can you still say to each other?"
       ],
       terms: ["conversation", "witness", "change", "help", "survive", "threat", "silence", "boundary", "trust"],
       prompt: "What is your final response to Basil?",
@@ -1830,10 +1854,10 @@ export const STORY_DATA = {
       choices: [
         {
           id: "accept-basil-help",
-          label: "Accept limited help.",
-          description: "You let Basil stay for an honest conversation and accept that support is not the same as forgiveness.",
+          label: "Say you are willing to accept his help.",
+          description: "You tell Basil you are willing to accept his help. You do not ask him to forgive you.",
           nextScene: "c5-after-the-door",
-          reflection: "You accepted limited help without claiming that the damage was repaired."
+          reflection: "You told Basil you were willing to accept his help."
         },
         {
           id: "end-the-conversation",
@@ -1844,7 +1868,7 @@ export const STORY_DATA = {
         },
         {
           id: "silence-the-witness",
-          label: "Silence the witness.",
+          label: "Threaten Basil to keep him silent.",
           description: "You make the danger clear: Basil must not speak of what he saw, and you want to prevent him from telling anyone.",
           nextScene: "c5-after-the-door",
           reflection: "You threatened the witness because you wanted to control what he could say."
@@ -1863,7 +1887,7 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } }, text: "The conversation reaches a breaking point, and the room falls silent.", sensitive: true },
         { when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } }, text: "Basil is dead. The room gives you no easy answer." },
         { when: { storyFact: { key: "basilOutcome", value: "alive-separated" } }, text: "Basil survives and leaves. The trust between you is severely damaged, and the distance between you is now a boundary he has chosen." },
-        { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Basil survives and leaves willing to offer limited human support. He does not forgive everything, solve you, or accept responsibility for your choices." },
+        { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Basil survives and leaves willing to offer limited human support. He cannot put your life right for you. He does not forgive everything or take responsibility for your choices." },
         "The next consequences lie beyond this room. Tonight offers no easy closing."
       ],
       conditionalText: [
@@ -1875,7 +1899,7 @@ export const STORY_DATA = {
       contentWarning: {
         when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } },
         title: "A difficult aftermath",
-        message: "This ending includes a factual, non-graphic death consequence. You can continue, skip the restrained transition, or pause without changing your progress.",
+        message: "This part may mention death or loss, even in the shorter version. You can pause here.",
         canSkip: true
       },
       nextScene: null,
@@ -1899,19 +1923,19 @@ export const STORY_DATA = {
         "Someone has seen the truth, and the room cannot become innocent simply because its door is closed. You still have the young public face. The portrait still holds the private evidence."
       ],
       conditionalText: [
-        { when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } }, text: "Basil's absence remains an unresolved loss. No further events are shown here; only the responsibility remains." },
+        { when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } }, text: "Basil's absence remains an unresolved loss. You still have to live with what happened in that room." },
         { when: { storyFact: { key: "basilOutcome", value: "alive-separated" } }, text: "Basil is alive, but his distance is a boundary he has chosen. Survival has not restored the old friendship." },
         { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Basil is alive and offers limited support. His support is not forgiveness, and it cannot make your choices for you." },
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Sibyl's loss returns as memory rather than a new event. The past cannot be visited again and made harmless." },
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "You remember Sibyl in the silence of the house. The past cannot be visited again and made harmless." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl is alive with an independent life. The distance between you is real, even when the house is full of memories." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl remains part of your life, with ordinary boundaries and questions that no beautiful explanation can remove." },
         { when: { behaviourProfile: "self-examining" }, text: "Your recent habit of looking for specifics gives you words for the question you have avoided." },
         { when: { behaviourProfile: "divided" }, text: "You move between honest flashes and polished escapes, never staying long in either place." },
         { when: { behaviourProfile: "pleasure-as-escape" }, text: "The old habit of turning difficulty into an attractive idea still waits close to the surface." }
       ],
-      terms: ["house", "quiet", "peace", "witness", "truth", "private", "evidence", "responsibility", "loss", "boundary", "survive", "support", "forgiveness", "memory", "distance", "change"],
+      terms: ["house", "quiet", "peace", "witness", "truth", "private", "evidence", "responsibility", "loss", "boundary", "survive", "support", "forgiveness", "memory", "distance", "change", "honest", "avoid"],
       nextScene: "c6-the-world-has-noticed",
-      sourceNote: "This compressed bridge carries Chapter V's witnessed consequence into Chapter VI without importing the detailed aftermath of Wilde's Chapters XIV–XVIII."
+      sourceNote: "Chapters XIV–XVIII of Wilde’s novel tell us more about the time that follows. Here, you return to a quiet house."
     },
     "c6-the-world-has-noticed": {
       chapterId: "chapter-6",
@@ -1929,11 +1953,11 @@ export const STORY_DATA = {
         { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Basil's limited support makes some conversations possible, but it cannot forgive you or speak for every part of your life." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-together" } }, text: "Sibyl's continuing closeness gives the evening an ordinary centre, not a perfect ending." },
         { when: { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }, text: "Sibyl's independent distance reminds you that another person's life cannot be held still by your explanation." },
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Memory makes the absent person present in the conversation, but it does not turn loss into a new event." }
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Even in her absence, Sibyl is part of the conversation." }
       ],
-      terms: ["consequence", "witness", "invitation", "distance", "rumour", "truth", "private", "public", "boundary", "support", "memory", "loss", "alive"],
+      terms: ["consequence", "witness", "invitation", "distance", "rumour", "truth", "private", "public", "boundary", "support", "memory", "loss", "alive", "proof", "schoolroom"],
       nextScene: "c6-a-new-life",
-      sourceNote: "The scene turns witnessed private evidence into social consequence without making public rumour equal proof."
+      sourceNote: "An invitation never comes. A conversation ends early. How much can either tell you?"
     },
     "c6-a-new-life": {
       chapterId: "chapter-6",
@@ -1944,9 +1968,9 @@ export const STORY_DATA = {
       paragraphs: [
         "You tell Henry that you have begun a new life. The sentence sounds brave when it is spoken quickly. It sounds less certain when the room becomes quiet.",
         "You offer one example. In the country, you chose not to continue a relationship for your own pleasure. You left a young woman free to make her own choice. She does not owe you gratitude, silence, love, or forgiveness.",
-        "Henry listens with his familiar ease. Then he asks the question you hoped the example would prevent: can one safe act prove a changed character?"
+        "Henry listens with his familiar ease. Then he asks the question you hoped the example would prevent: how much does a good deed prove if it costs you nothing?"
       ],
-      terms: ["change", "life", "example", "country", "pleasure", "freedom", "choice", "dignity", "forgiveness", "question", "proof", "character"],
+      terms: ["change", "life", "example", "country", "pleasure", "freedom", "choice", "dignity", "forgiveness", "question", "proof", "character", "silence"],
       prompt: "How do you present the act?",
        decisionLabel: "State, prove, or question the claim",
       choices: [
@@ -1972,7 +1996,7 @@ export const STORY_DATA = {
           reflection: "You admitted that a kind result does not explain its motive."
         }
       ],
-      sourceNote: "This conversation adapts Wilde's Chapter XIX through newly written B1 prose; the claimed act is evidence Dorian offers, not a redemption reward."
+      sourceNote: "In Chapter XIX of Wilde’s novel, Dorian tells Lord Henry about a good deed. What does he hope it will prove?"
     },
     "c6-the-good-act": {
       chapterId: "chapter-6",
@@ -1981,7 +2005,7 @@ export const STORY_DATA = {
       title: "One Example",
       location: "The same drawing room",
       paragraphs: [
-        "The act was small. The young woman wanted freedom from the part you had imagined for her. You noticed this and did not continue to press your own pleasure into the conversation.",
+        "The act was small. The young woman wanted freedom from the part you had imagined for her. You noticed this and stopped pressing her to do what you wanted.",
         "Nothing heroic happened. No one applauded. She simply kept the right to choose her own life. That right belonged to her before you noticed it.",
         "Henry turns the example over with a smile that is not quite kind. One act can reduce immediate harm, he says. It cannot explain a whole life."
       ],
@@ -1990,9 +2014,9 @@ export const STORY_DATA = {
         { when: { choice: { sceneId: "c6-a-new-life", choiceId: "use-it-as-proof" } }, text: "The example grows larger in your telling until it almost covers the years Henry is asking you to remember." },
         { when: { choice: { sceneId: "c6-a-new-life", choiceId: "admit-the-uncertainty" } }, text: "Naming uncertainty does not erase the good result. It only refuses to make the result answer every question." }
       ],
-      terms: ["act", "freedom", "choice", "pleasure", "harm", "life", "example", "change", "history", "question", "answer", "uncertainty"],
+      terms: ["act", "freedom", "choice", "pleasure", "harm", "life", "example", "change", "history", "question", "answer", "uncertainty", "kind", "explain", "character"],
       nextScene: "c6-the-test-of-motive",
-       sourceNote: "The claimed good act remains specific and limited; the woman remains a person, not a romance or a reward."
+       sourceNote: "How does the young woman’s own choice help us understand Dorian’s actions?"
     },
     "c6-the-test-of-motive": {
       chapterId: "chapter-6",
@@ -2004,20 +2028,20 @@ export const STORY_DATA = {
         "You remember the moment again. The result was considerate. The motive is harder to hold still.",
         "Did you protect her dignity, or did you protect the image you wanted to have of yourself? Henry does not answer for you. He only leaves the question where you cannot politely move it away."
       ],
-      terms: ["motive", "dignity", "image", "question", "responsibility", "change", "protect", "honest"],
+      terms: ["motive", "dignity", "image", "question", "responsibility", "change", "protect", "honest", "hold still"],
       prompt: "What will you admit about the motive?",
        decisionLabel: "Dignity, image, or refusal",
       choices: [
         {
           id: "protect-her-dignity",
           label: "Admit that her freedom mattered.",
-          description: "You give the other person an independent reason for the act.",
+          description: "You acted because her freedom mattered to you.",
           nextScene: "c6-the-last-proof",
           reflection: "You admitted that her dignity and freedom mattered independently of you."
         },
         {
           id: "protect-my-image",
-          label: "Admit that I wanted to feel innocent.",
+          label: "Admit that you wanted to feel innocent.",
           description: "You identify the self-protective wish inside the apparently good act.",
           nextScene: "c6-the-last-proof",
           reflection: "You admitted that the act also protected the image you wanted of yourself."
@@ -2049,7 +2073,7 @@ export const STORY_DATA = {
         { when: { choice: { sceneId: "c6-the-test-of-motive", choiceId: "protect-my-image" } }, text: "The admission makes the portrait harder to dismiss. Feeling innocent is not the same as becoming different." },
         { when: { choice: { sceneId: "c6-the-test-of-motive", choiceId: "refuse-the-question" } }, text: "You refuse the question, but the portrait does not need your permission to keep the history it has carried." }
       ],
-      terms: ["portrait", "evidence", "conscience", "history", "image", "face", "change", "explanation", "motive", "life", "watchful", "damage"],
+      terms: ["portrait", "evidence", "conscience", "history", "image", "face", "change", "explanation", "motive", "life", "watchful", "damage", "explain", "undo"],
       nextScene: "c6-what-it-shows",
        sourceNote: "The final damaged image adapts Wilde's Chapter XX and is shown through the portrait itself."
     },
@@ -2063,7 +2087,7 @@ export const STORY_DATA = {
         "The image does not speak in words. You must decide what kind of evidence it is before you decide what to do with it.",
         "An interpretation can be honest without being complete. The portrait may hold a history you cannot undo, or it may be a supernatural object whose judgement you do not fully accept. No single answer can settle the question for you."
       ],
-      terms: ["interpretation", "evidence", "history", "portrait", "supernatural", "judge", "truth", "responsibility", "choice"],
+      terms: ["interpretation", "evidence", "history", "portrait", "supernatural", "judge", "truth", "responsibility", "choice", "honest", "undo"],
       prompt: "What does the portrait show?",
        decisionLabel: "Face, blame, or question the image",
       choices: [
@@ -2089,7 +2113,7 @@ export const STORY_DATA = {
           reflection: "You questioned whether an image can define the whole truth about you."
         }
       ],
-       sourceNote: "This choice changes only your interpretation. It does not alter the portrait, survival, restoration, or the final action."
+       sourceNote: "This choice changes how you understand the portrait. The final choice is still yours."
     },
     "c6-the-final-choice": {
       chapterId: "chapter-6",
@@ -2099,7 +2123,7 @@ export const STORY_DATA = {
       location: "Before the portrait",
       paragraphs: [
         "The portrait is the last evidence you have tried to control. The past cannot be undone by a sentence, and one final action cannot make earlier harm disappear.",
-        "You understand the risk before you choose. If you attack the portrait, you may break more than a secret. The consequence may be irreversible for you. If you leave it untouched, the evidence remains outside your control."
+        "Before you choose, consider what might happen. If you attack the portrait, you may break more than a secret. The consequence may be irreversible for you. If you leave it untouched, the evidence remains outside your control."
       ],
       conditionalText: [
         { when: { choice: { sceneId: "c6-what-it-shows", choiceId: "face-what-it-shows" } }, text: "You have admitted that the image holds a history. Now you must decide whether to stop hiding that truth." },
@@ -2108,7 +2132,7 @@ export const STORY_DATA = {
       ],
       terms: ["portrait", "evidence", "truth", "history", "secret", "choice", "irreversible", "destroy", "hide", "risk", "responsibility", "change"],
       prompt: "What will you do with the final evidence?",
-       decisionLabel: "Face, conceal, or destroy",
+       decisionLabel: "Face, conceal, or attack",
       choices: [
         {
           id: "stop-hiding-the-truth",
@@ -2126,13 +2150,13 @@ export const STORY_DATA = {
         },
         {
           id: "destroy-the-portrait",
-          label: "Destroy the portrait and end the secret.",
-          description: "You turn against the supernatural bond or secret, knowing that the consequence may be irreversible.",
+          label: "Attack the portrait to end the secret.",
+          description: "You attack the portrait to end its mysterious power. The consequences may be irreversible.",
           nextScene: "c6-what-remains",
-          reflection: "You chose to destroy the portrait and end the secret, knowing the risk was irreversible."
+          reflection: "You chose to attack the portrait to put an end to the secret."
         }
       ],
-      sourceNote: "Your last decision determines what happens next. The risk is clear before you choose; the scene stays focused on the decision."
+      sourceNote: "Your last decision determines what happens next."
     },
     "c6-what-remains": {
       chapterId: "chapter-6",
@@ -2143,30 +2167,30 @@ export const STORY_DATA = {
       location: "The room after the final choice",
       paragraphs: [
         "The room is quiet. The final choice has not repaired the past; it has shown what you are willing to do with the truth that remains.",
-        { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "Dorian is dead." },
+        { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "Your life has ended." },
         { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "The portrait returns to its original young appearance." },
-        { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "The body that had been young now carries the age and damage that the image had carried." },
-        { when: { storyFact: { key: "chapterSixOutcome", value: "truth-faced" } }, text: "You stop hiding the truth. You remain alive, but the story offers no promise of forgiveness, legal pardon, restored relationships, or a better portrait." },
+        { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "The body that had been young now carries the age and damage that the image had carried.", sensitive: true, shortText: "The painting no longer shows age and damage." },
+        { when: { storyFact: { key: "chapterSixOutcome", value: "truth-faced" } }, text: "You stop hiding the truth. You are still alive. Whether others will forgive you, what the law will decide, and whether your friends will return remain uncertain. Even the portrait offers no promise of change." },
         { when: { storyFact: { key: "chapterSixOutcome", value: "secret-kept" } }, text: "You cover the portrait again and survive. The secret is hidden once more, but what the portrait shows has not changed." },
       ],
       conditionalText: [
-        { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Basil's limited support does not solve the past after the final image." },
-        { when: { storyFact: { key: "basilOutcome", value: "alive-separated" } }, text: "Basil's chosen distance remains real. Dorian's decision about the portrait cannot change it." },
+        { when: { storyFact: { key: "basilOutcome", value: "alive-helping" } }, text: "Even the help Basil offered cannot undo the past." },
+        { when: { storyFact: { key: "basilOutcome", value: "alive-separated" } }, text: "Basil's chosen distance remains real. Your decision about the portrait cannot change it." },
         { when: { storyFact: { key: "basilOutcome", value: "dead-canonical" } }, text: "Basil's absence remains part of the consequence." },
         { when: { all: [{ storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "Sibyl's life continues, but closeness did not prevent this ending." },
         { when: { all: [{ storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }] }, text: "Sibyl's life continues at a distance. The past remains beyond repair." },
         { when: { all: [{ not: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } } }, { storyFact: { key: "sibylOutcome", value: "alive-together" } }] }, text: "Sibyl remains part of your life, but closeness does not erase what the image remembers." },
-        { when: { all: [{ not: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } } }, { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }] }, text: "Sibyl remains alive and independent; the ending does not promise that distance will disappear." },
-        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Sibyl's loss remains memory and responsibility, not a new event in the room." },
+        { when: { all: [{ not: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } } }, { storyFact: { key: "sibylOutcome", value: "alive-estranged" } }] }, text: "Sibyl lives her own life. You do not know if the two of you will ever be close again." },
+        { when: { storyFact: { key: "sibylOutcome", value: "dead-canonical" } }, text: "Nothing can bring Sibyl back. What happened to her cannot be undone." },
         { when: { storyFact: { key: "chapterSixOutcome", value: "truth-faced" } }, text: "THE END" },
         { when: { storyFact: { key: "chapterSixOutcome", value: "secret-kept" } }, text: "THE END" },
         { when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } }, text: "THE END" }
       ],
-      terms: ["choice", "truth", "portrait", "secret", "irreversible", "young", "body", "age", "damage", "alive", "survive", "evidence", "concealment", "support", "forgiveness", "distance", "loss", "responsibility"],
+      terms: ["choice", "truth", "portrait", "secret", "irreversible", "young", "body", "age", "damage", "alive", "survive", "evidence", "concealment", "support", "forgiveness", "distance", "loss", "responsibility", "appearance", "hide", "undo"],
       contentWarning: {
         when: { storyFact: { key: "chapterSixOutcome", value: "portrait-destroyed" } },
-        title: "A non-graphic final consequence",
-        message: "This ending includes a factual, non-graphic death consequence. You can continue, skip the restrained transition, or pause without changing your progress.",
+        title: "A difficult moment",
+        message: "This part may mention death or loss, even in the shorter version. You can pause here.",
         canSkip: true
       },
       nextScene: null,

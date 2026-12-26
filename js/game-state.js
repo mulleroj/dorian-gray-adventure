@@ -1,5 +1,5 @@
-const STORAGE_KEY = "dorian-gray-portrait-secret-save-v2";
-const LEGACY_STORAGE_KEY = "dorian-gray-portrait-secret-save-v1";
+export const STORAGE_KEY = "dorian-gray-portrait-secret-save-v2";
+export const LEGACY_STORAGE_KEY = "dorian-gray-portrait-secret-save-v1";
 const CURRENT_VERSION = 2;
 
 export const STORY_FACT_KEYS = Object.freeze({
@@ -151,7 +151,10 @@ export function normaliseState(input) {
   };
 }
 
+// Synchronous adapter for existing non-browser engine clients. The browser
+// must use progress-store.js, which also guards resets and migrations.
 export function saveState(state) {
+  if (typeof window !== "undefined") throw new Error("Use the locked progress store");
   const next = normaliseState({ ...state, version: CURRENT_VERSION, updatedAt: new Date().toISOString() });
   if (!next) throw new Error("Cannot save an invalid game state");
   localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
@@ -170,11 +173,6 @@ function readStateFromKey(key) {
 
 export function loadState() {
   return readStateFromKey(STORAGE_KEY) ?? readStateFromKey(LEGACY_STORAGE_KEY);
-}
-
-export function clearState() {
-  localStorage.removeItem(STORAGE_KEY);
-  localStorage.removeItem(LEGACY_STORAGE_KEY);
 }
 
 export function hasSavedGame() {

@@ -1,0 +1,30 @@
+[data-student-export] { color: var(--gold-bright); margin: 0 0 1rem; }
+.student-export { line-height: 1.5; overflow-wrap: anywhere; }
+.student-export .modal-card h2 { font-size: clamp(26px, 6vw, 36px); }
+.student-export select {
+  display: block; width: 100%; min-height: 44px; margin: .4rem 0 1rem; padding: .5rem;
+  font: inherit; background: var(--night); color: var(--ink); border: 1px solid var(--control);
+}
+.student-export fieldset { min-width: 0; margin: 0; padding: 0 1rem; border: 1px solid var(--line); }
+.student-export legend, .student-export strong { color: var(--gold-bright); }
+.student-export strong { display: block; font-size: .9rem; }
+.student-export fieldset label {
+  display: flex; align-items: flex-start; gap: .75rem; min-height: 44px; padding: .75rem 0;
+  white-space: pre-wrap; cursor: pointer;
+}
+.student-export fieldset label + label { border-top: 1px solid var(--line); }
+.student-export input { width: 1.2rem; height: 1.2rem; flex-shrink: 0; accent-color: var(--gold); }
+.student-export pre, .student-export-sheet { white-space: pre-wrap; overflow-wrap: anywhere; font: 1.06rem/1.6 Georgia, serif; }
+.student-export pre {
+  padding: 1rem; min-height: 4rem; max-height: 45vh; overflow: auto;
+  background: #fffaf1; color: #211b25; user-select: text;
+}
+.student-export pre:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 3px; }
+.student-export pre:empty::after { content: "Your selection will appear here."; color: #6b5428; font-style: italic; }
+.student-export button:disabled { opacity: .6; cursor: default; }
+.student-export-sheet { display: none; }
+@media print {
+  body.sharing-reflection { background: white !important; color: black !important; overflow: visible !important; }
+  body.sharing-reflection > :not(.student-export-sheet), .student-export::backdrop { display: none !important; }
+  body.sharing-reflection > .student-export-sheet { display: block; margin: 0; font-size: 12pt; }
+}

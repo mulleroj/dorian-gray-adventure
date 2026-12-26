@@ -6,21 +6,32 @@
   <meta name="description" content="The Picture of Dorian Gray: The Portrait's Secret — a branching English reading adventure." />
   <title>The Portrait's Secret</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="css/readers-journal.css" />
+  <link rel="stylesheet" href="css/student-export.css" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   </head>
   <body>
     <div class="site-shell">
       <header class="topbar">
-        <a class="brand" href="#home" aria-label="The Portrait's Secret home">
+        <a class="brand" href="#home" title="Home">
           <span class="brand-mark" aria-hidden="true">✦</span>
-          <span><strong>The Portrait's Secret</strong><small>A Dorian Gray adventure</small></span>
+          <span><strong>The Portrait's Secret</strong> <small>A Dorian Gray adventure</small></span>
+          <span class="visually-hidden">Home</span>
         </a>
         <nav class="top-actions" aria-label="Application tools">
-          <button class="text-button" id="teacher-mode-button" type="button">Teacher mode</button>
+          <button class="text-button" id="journal-button" type="button" hidden>Journal</button>
+          <button class="text-button" id="quick-note-button" aria-haspopup="dialog" type="button" hidden>Quick note</button>
+          <button class="text-button" id="teacher-mode-button" aria-haspopup="dialog" type="button">Teacher mode</button>
         </nav>
       </header>
 
-      <main id="app" tabindex="-1"></main>
+      <div class="visually-hidden" role="status" id="reading-status"></div>
+      <div class="visually-hidden" role="status" id="save-status"></div>
+      <div class="visually-hidden" role="status" id="journal-status"></div>
+      <main id="app" tabindex="-1">
+        <p>Open this book using the web link from your teacher. JavaScript must be enabled.</p>
+        <noscript>Enable JavaScript and reload the page to start reading.</noscript>
+      </main>
 
 <footer class="site-footer">
   <span id="footer-chapter">Chapter I · The Beautiful Young Man</span>
@@ -47,6 +58,59 @@
         </div>
         <div id="portrait-viewer-stage" class="portrait-viewer-stage mode-full" aria-live="polite"></div>
         <p id="portrait-viewer-caption" class="portrait-viewer-caption">The complete 4:5 portrait, held in its original proportions.</p>
+      </div>
+    </dialog>
+
+    <dialog id="quick-note-dialog" class="modal journal-dialog" aria-labelledby="quick-title">
+      <h2 id="quick-title">Quick note</h2>
+      <p id="quick-help">You may write in English or Czech. No language switch is needed.</p>
+      <p id="quick-context" class="journal-context-line"></p>
+      <label for="quick-link">Link</label>
+      <select id="quick-link">
+        <option value="scene">This scene</option>
+        <option value="chapter">This chapter</option>
+        <option value="reading">This reading</option>
+        <option value="character">A character</option>
+        <option value="quotation">A saved quotation</option>
+        <option value="portrait">A documented portrait</option>
+        <option value="none">Link to this reading</option>
+      </select>
+      <div id="quick-link-detail"></div>
+      <label for="quick-text">Your note</label>
+      <textarea id="quick-text" aria-describedby="quick-help"></textarea>
+      <div class="journal-row">
+        <button class="button" type="button" id="quick-save">Save note</button>
+        <button class="button" type="button" id="quick-cancel">Cancel</button>
+        <button class="button" type="button" id="quick-copy">Copy text</button>
+      </div>
+      <p id="quick-status" class="journal-status" role="status" aria-live="polite"></p>
+    </dialog>
+
+    <dialog id="journal-print-dialog" class="modal journal-dialog" aria-labelledby="print-title">
+      <h2 id="print-title">Print or save as PDF</h2>
+      <p>Choose what to include. Private notes start unselected.</p>
+      <p class="journal-warning">Notes stay in this browser. Anyone using this browser profile may open them. Local storage is not a locked vault. Nothing is sent to a teacher or a server.</p>
+      <div id="print-options"></div>
+      <h3>Preview of selected content</h3>
+      <div id="print-preview" class="journal-entry"></div>
+      <div class="journal-row">
+        <button class="button" type="button" id="print-go">Print</button>
+        <button class="button" type="button" id="print-cancel">Cancel</button>
+      </div>
+    </dialog>
+
+    <dialog id="clear-private" class="modal journal-dialog" aria-labelledby="clear-title">
+      <h2 id="clear-title">Delete all private texts?</h2>
+      <p>Delete all notes, answers, reasons, drafts and recovery copies (including damaged copies) from every reading of this book in this browser profile? This includes texts from anyone using this profile, including open tabs. Story progress and downloaded files will stay.</p>
+      <form method="dialog"><button class="button" autofocus>Cancel</button>
+        <button class="button" type="button" data-erase>Delete all private texts</button></form>
+    </dialog>
+    <dialog id="journal-confirm-dialog" class="modal journal-dialog" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">Delete this note?</h2>
+      <p>The note text will be removed from this journal.</p>
+      <div class="journal-row">
+        <button class="button" type="button" id="confirm-yes">Delete</button>
+        <button class="button" type="button" id="confirm-no">Cancel</button>
       </div>
     </dialog>
 
